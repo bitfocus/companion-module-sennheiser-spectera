@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.5.1] - 2026-12-01
 
 ### Added
 
@@ -18,7 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Mobile device MIC level variables and Status (Meters) presets stuck at -127.5 when the device has a Command Behavior (Momentary or Latching) and its Command-enabled output routing differs from the Command-disabled routing ([#37](https://github.com/bitfocus/companion-module-sennheiser-spectera/issues/37))
+- Mobile device MIC level variables and Status (Meters) presets stuck at -127.5 when the device has a Command Behavior (Momentary or Latching) and its Command-enabled output routing differs from the Command-disabled routing
 - Mobile device MIC level going silent when the Command button is pressed or latched while Mute and Talk are routed to different interfaces. The meter now follows the interface that is passing audio
 - **Audio Output Interfaces** variable not updating when a mobile device's Command Behavior or MIC link changed
 
@@ -90,7 +90,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release
 
-[unreleased]: https://github.com/bitfocus/companion-module-sennheiser-spectera/compare/v1.1.0...HEAD
+[1.5.1]: https://github.com/bitfocus/companion-module-sennheiser-spectera/compare/v1.5.0...v1.5.1
+[1.5.0]: https://github.com/bitfocus/companion-module-sennheiser-spectera/compare/v1.1.0...v1.5.0
 [1.1.0]: https://github.com/bitfocus/companion-module-sennheiser-spectera/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/bitfocus/companion-module-sennheiser-spectera/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/bitfocus/companion-module-sennheiser-spectera/releases/tag/v1.0.0
